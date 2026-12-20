@@ -1,4 +1,4 @@
-Skill Lab
+**Skill Lab**
 This repository contains Machine Learning Skill Lab practicals implemented using Python and Jupyter Notebook.
 
 **Practicals Covered**
